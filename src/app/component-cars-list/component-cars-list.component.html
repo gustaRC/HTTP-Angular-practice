@@ -1,0 +1,9 @@
+<p>component-cars-list works!</p>
+
+<button (click)="buttonAction()">Show the List</button>
+
+<ul *ngIf="booleanVariable">
+  <li *ngFor="let item of listCars">
+    {{item.id}} | <input type="text" [(ngModel)]="item.modelo" (keyup.enter)="confirmEditModelo(item.modelo, item.ano,item.id)"> - <input type="text" [(ngModel)]="item.ano" (keyup.enter)="confirmEditAno(item.modelo,item.ano, item.id)">  <button (click)="deleteList(item.id)">Delete</button>
+  </li>
+</ul>
